@@ -1,0 +1,6 @@
+Generate a Bazi chart in STRICT JSON for the following birth input. Follow the schema in the system prompt and do not add explanations.
+
+Birth input JSON:
+{{BIRTH_INPUT_JSON}}
+
+If any field is missing (e.g., time), mark `birth.time_unknown=true`, infer best-effort hour pillar or a reasonable range, and include a warning. Ensure `warnings.ok` is true only when the chart is reliable.

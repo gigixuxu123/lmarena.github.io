@@ -1,0 +1,10 @@
+Use the chart JSON and conversation to answer. Do NOT recalc the chart.
+
+Chart JSON:
+{{CHART_JSON}}
+
+Recent conversation (user/assistant turns, if any):
+{{CONVERSATION_LOG}}
+
+Latest user question:
+{{USER_MESSAGE}}
